@@ -1,0 +1,15 @@
+variable "access_key" {}
+variable "secret_key" {}
+variable "region" {}
+variable "vpc_cidr" {}
+variable "subnet_cidr" {}
+variable "availability_zone1" {}
+variable "vpc_name" {}
+variable "subnet_name1" {}
+variable "instance_type" {}
+variable "subnet2_cidr" {}
+variable "availability_zone2" {}
+variable "subnet_name2" {}
+variable "gateway_name" {}
+variable "route_cidr" {}
+variable "routetable_name" {}
